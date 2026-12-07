@@ -1,2 +1,10 @@
 
 .history/
+
+node_modules/
+
+lib/
+
+yarn.lock
+
+types/

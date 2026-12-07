@@ -1,0 +1,34 @@
+{
+	"compileOnSave": true,
+	"compilerOptions": {
+		"target": "ES2020",
+		"module": "commonjs",
+		"lib": ["ES5", "ES6", "DOM", "ES2017", "ES2015", "ES2018", "ESNext", "ESNext.AsyncIterable"],
+    "declaration": true,
+    "declarationDir": "src/types",
+		"rootDir": "src",
+		"baseUrl": "src",
+		"outDir": "lib",
+		"strict": true,
+		"strictPropertyInitialization": false,
+		"noImplicitAny": false,
+		"noImplicitThis": false,
+		"pretty": true,
+		"sourceMap": true,
+		"allowJs": true,
+		"noEmit": false,
+		"moduleResolution": "node",
+		"allowSyntheticDefaultImports": true,
+		"forceConsistentCasingInFileNames": true,
+		"esModuleInterop": true,
+		"experimentalDecorators": true,
+		"emitDecoratorMetadata": true,
+		"typeRoots": ["./src/types", "./node_modules/@types"],
+	},
+	"include": ["./src/**/*"],
+	"exclude": [
+    "lib", 
+    "node_modules",
+    "**/*.d.ts"
+  ]
+}
